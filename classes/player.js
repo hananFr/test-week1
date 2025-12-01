@@ -1,17 +1,14 @@
-class riddle {
-    constructor(id, name, taskDescription, correctAnswer) {
-        this.id = id;
+export default class Player {
+    constructor(name){
         this.name = name;
-        this.taskDescription = taskDescription;
-        this.correctAnswer = correctAnswer;
-        this.resolved = false;
-    }
-    display() {
-        console.log(this.taskDescription.description)
+        this.times = [];
     }
 
-    checkAnswer(playerAnswer){
-        this.resolved = playerAnswer === this.correctAnswer
-        
+    showstats(){
+        const total = this.times.reduce((total, val) => total+=val);
+        const avg = total / this.times.length
+        console.log(`Total time: ${total}`);
+        console.log(`Avg time: ${avg}`);
     }
+    
 }

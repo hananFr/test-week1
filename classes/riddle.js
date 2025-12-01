@@ -20,17 +20,5 @@ export default class Riddle {
             const playerAnswer = await rl(this.taskDescription);
             resolved = this.checkAnswer(playerAnswer)
         }
-    }
-    async measuringTime(fn) {
-        const start = new Date().getTime()
-        await fn()
-        const end = new Date().getTime();
-        return ((end - start) / 1000).toFixed(2);
-    }
-    async play() {
-        return await this.measuringTime(this.ask.bind(this))
-    }
+    }    
 }
-// const riddle = new Riddle({id:1, name:'math', taskDescription:'1+1', correctAnswer:'2'});
-
-// riddle.ask()

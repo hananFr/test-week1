@@ -4,5 +4,6 @@ import { riddle3 } from "./r3.js";
 import { riddle4 } from "./r4.js";
 import { riddle5 } from "./r5.js";
 import { riddle6 } from "./r6.js";
+import { riddle7 } from "./r7.js";
 
-export const riddles = [riddle1, riddle2, riddle3, riddle4, riddle5, riddle6];
+export const allRiddles = [riddle1, riddle2, riddle3, riddle4, riddle5, riddle6, riddle7];

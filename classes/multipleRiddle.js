@@ -17,7 +17,3 @@ export default class MultipleRiddle extends Riddle {
     }
 }
 
-// const riddle = new MultipleRiddle({id:1, name:'math', taskDescription:'1+1', correctAnswer:'2'}, ['2', '3', '4']);
-// console.log(riddle)
-
-// console.log( await riddle.play()) 

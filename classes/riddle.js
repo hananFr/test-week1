@@ -7,6 +7,7 @@ export default class Riddle {
         this.taskDescription = taskDescription;
         this.correctAnswer = correctAnswer;
     }
+
     display() {
         console.log(this.taskDescription.description)
     }
@@ -14,6 +15,7 @@ export default class Riddle {
     checkAnswer(playerAnswer) {
         return playerAnswer === this.correctAnswer;
     }
+    
     async ask() {
         let resolved = false
         while (!resolved) {
